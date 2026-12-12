@@ -1,26 +1,27 @@
 {
-  "id": "./",
-  "name": "أطلس عودة الذكي — RC4",
-  "short_name": "أطلس عودة",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#0a0b1f",
-  "theme_color": "#0a0b1f",
-  "lang": "ar",
-  "dir": "rtl",
-  "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
+ "name": "أطلس عودة الذكي R3.1 | Yallop Smart Atlas",
+ "short_name": "أطلس عودة",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0a0b1f",
+ "theme_color": "#0a0b1f",
+ "description": "Yallop (NAO TN 69) crescent visibility atlas, 1900–2100",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
 }
