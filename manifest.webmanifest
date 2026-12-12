@@ -1,27 +1,27 @@
 {
- "name": "أطلس عودة الذكي R3.1 | Yallop Smart Atlas",
- "short_name": "أطلس عودة",
- "lang": "ar",
- "dir": "rtl",
- "start_url": "./",
- "scope": "./",
- "display": "standalone",
- "orientation": "any",
- "background_color": "#0a0b1f",
- "theme_color": "#0a0b1f",
- "description": "Yallop (NAO TN 69) crescent visibility atlas, 1900–2100",
- "icons": [
-  {
-   "src": "icon-192.png",
-   "sizes": "192x192",
-   "type": "image/png",
-   "purpose": "any maskable"
-  },
-  {
-   "src": "icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any maskable"
-  }
- ]
+  "name": "أطلس عودة الذكي R3.1 | Odeh Smart Atlas",
+  "short_name": "أطلس عودة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0b1f",
+  "theme_color": "#0a0b1f",
+  "description": "Odeh crescent visibility atlas (2004/2006), R3.1",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
