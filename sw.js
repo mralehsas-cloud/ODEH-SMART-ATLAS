@@ -1,5 +1,5 @@
 /* أطلس عودة الذكي R3.1 — offline service worker. Cache name carries the SHA-256 prefix of index.html: a new deployment replaces the old cache. */
-const CACHE='odeh31-atlas-R3.1-995b936f03e9';
+const CACHE='odeh31-atlas-R3.1-ad144cc76c90';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(x=>x!==CACHE && /^odeh/i.test(x)).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
